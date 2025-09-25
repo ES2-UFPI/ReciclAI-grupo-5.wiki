@@ -28,8 +28,3 @@ O descarte incorreto de resíduos gera impactos ambientais e sociais significati
 
 ---
 
-## 📂 Navegação
-- [Arquitetura do Sistema](./Arquitetura-do-Sistema)  
-- [Módulos do Sistema](./Modulos-do-Sistema)  
-- [Diagramas](./Diagramas)  
-- [Definição Tecnológica](./Definicao-Tecnologica)
