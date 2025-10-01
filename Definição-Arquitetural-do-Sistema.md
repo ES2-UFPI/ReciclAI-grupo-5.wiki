@@ -13,7 +13,15 @@ Template: É responsável por apresentar os dados ao usuário. Ele contém as pa
 <img width="452" height="515" alt="visãoGeral_arq_ES2" src="https://github.com/user-attachments/assets/5b809fe2-25dc-4d07-9139-9c14ffa6db49" />
 
 
+# Definição tecnológica
 
+    |     | Tecnologia | Linguagem |
+    | --- | --- | --- |
+    | Front-end(Client) | React | JavaScript, HTML e CSS |
+    | --- | --- | --- |
+    | Back-end(API) | Django | Python |
+    | --- | --- | --- |
+    | Data base | PostgreeSQL | SQL |
 
 
 
