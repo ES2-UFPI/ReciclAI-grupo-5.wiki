@@ -16,11 +16,8 @@ Template: É responsável por apresentar os dados ao usuário. Ele contém as pa
 # Definição tecnológica
 
 |     | Tecnologia | Linguagem |
-| --- | --- | --- |
 | Front-end(Client) | React | JavaScript, HTML e CSS |
-| --- | --- | --- |
 | Back-end(API) | Django | Python |
-| --- | --- | --- |
 | Data base | PostgreeSQL | SQL |
 
 
