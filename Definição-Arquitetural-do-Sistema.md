@@ -48,6 +48,10 @@ Uma explicação para contêiner seria uma caixa padronizada e selada que empaco
 <https://www.docker.com/>
 
 
+# Diagrama de implantação
+
+
+
  
 
 
