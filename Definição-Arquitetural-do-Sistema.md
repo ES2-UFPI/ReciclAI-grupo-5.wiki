@@ -36,7 +36,7 @@ __PostgreSQL__ é um sistema de gerenciamento de banco de dados relacional de c�
 
 * __Front-end(Cliente) - React__
 
-__React__ é uma das bibliotecas JavaScript mais populares e poderosas do mercado. Ela facilita a criação de interfaces de usuário complexas e dinâmicas, com ótimo desempenho e uma vasta comunidade de suporte e recurso. Foi escolhida devido a grande popularidade e uso em aplicações web. O framework Django pode ser utilizado com qualquer framework/biblitoeca front-end, no entanto, escolher o React parece a escolha mais correta.
+__React__ é uma das bibliotecas JavaScript mais populares e poderosas do mercado. Ela facilita a criação de interfaces de usuário complexas e dinâmicas, com ótimo desempenho e uma vasta comunidade de suporte e recurso. Foi escolhida devido a grande popularidade e uso em aplicações web. O framework Django pode ser utilizado com qualquer framework/biblitoeca front-end, no entanto, escolher o React parece ser a escolha mais correta.
 
 <https://react.dev/>
 
