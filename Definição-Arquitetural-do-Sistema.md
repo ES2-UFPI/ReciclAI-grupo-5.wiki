@@ -13,13 +13,21 @@ Template: É responsável por apresentar os dados ao usuário. Ele contém as pa
 <img width="452" height="515" alt="visãoGeral_arq_ES2" src="https://github.com/user-attachments/assets/5b809fe2-25dc-4d07-9139-9c14ffa6db49" />
 
 
-# Definição tecnológica
+## Definição tecnológica
 
 |     | Tecnologia | Linguagem |
 | --- | ---- | ---- |
 | Front-end(Client) | React | JavaScript, HTML e CSS |
 | Back-end(API) | Django | Python |
 | Data base | PostgreeSQL | SQL |
+
+* __Back-end(API) Django com Python__
+
+__Django__ é um framework web de alto nível de desenvolvimento rápido e limpo. É conhecido por sua segurança, capacidade de escalabilidade e e pela inclusão de ferramentas úteis, como um painel de administração pronto pra uso. O framework foi selecionado para esse projeto devido a sua suposta facilidade de aprendizado e também por ser bastante utilizado no mercado de trabalho, sendo então, uma ótima oportunidade para ter contato com um framework em alta. 
+
+
+
+
 
 
 
