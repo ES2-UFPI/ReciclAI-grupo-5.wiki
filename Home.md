@@ -25,6 +25,6 @@ O descarte incorreto de resíduos gera impactos ambientais e sociais significati
 
 ## 👨‍💻 Equipe
 - [Guilherme Oliveira Desidério](https://github.com/guidesiderio)
-
+- [Anthony Rios Amorim](https://github.com/anthonyamrm)
 ---
 
