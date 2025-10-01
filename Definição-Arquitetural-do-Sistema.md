@@ -36,10 +36,10 @@ __PostgreSQL__ é um sistema de gerenciamento de banco de dados relacional de c�
 
 __React__ é uma das bibliotecas JavaScript mais populares e poderosas do mercado. Ela facilita a criação de interfaces de usuário complexas e dinâmicas, com ótimo desempenho e uma vasta comunidade de suporte e recurso. Foi escolhida devido a grande popularidade e uso em aplicações web. O framework Django pode ser utilizado com qualquer framework/biblitoeca front-end, no entanto, escolher o React parece a escolha mais correta.
 
-*__Conteinerização__
+* __Conteinerização__
 
 __Docker__ é uma plataforma open-source que permite aos desenvolvedores construir, implementar, executar, atualizar e gerenciar containers.
-Uma explicação para contêiner seria uma caixa padronizada e selada que empacota uma aplicação e tudo o que ela precisa para rodar, garantindo que ela funcione de forma idêntica em qualquer lugar. Essa ferramenta vai ser utilizada apenas no banco de dados. 
+Uma explicação para contêiner seria uma caixa padronizada e selada que empacota uma aplicação e tudo o que ela precisa para rodar, garantindo que ela funcione de forma idêntica em qualquer lugar.
 
 
  
