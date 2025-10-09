@@ -21,7 +21,7 @@
 |  Caso de uso | Tarefa |  Issues  |   Pontos  |   Responsável |  Status  |
 | --- | --- | --- | --- | --- | --- |
 | Autenticação | Login | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/24 | 5  | Anthony  |  Em andamento  |
-| Autenticação | Logout | 
+| Autenticação | Logout | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/25 | 5 | Anthony | Em andamento | 
 | Douglas | Desenvolvedor | 
 | Guilherme | Desenvolvedor |
  
