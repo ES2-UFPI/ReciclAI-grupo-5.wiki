@@ -20,8 +20,8 @@
 ## História plenejada da Sprint
 |  Caso de uso | Tarefa |  Issues  |   Pontos  |   Responsável |  Status  |
 | --- | --- | --- | --- | --- | --- |
-| Anthony | Desenvolvedor e Líder | 
-| Alan | Desenvolvedor | 
+| Autenticação | Login | https://github.com/orgs/ES2-UFPI/projects/92?pane=issue&itemId=132390806 | 5  | Anthony  |  Em andamento  |
+| Autenticação | Logout | 
 | Douglas | Desenvolvedor | 
 | Guilherme | Desenvolvedor |
  
