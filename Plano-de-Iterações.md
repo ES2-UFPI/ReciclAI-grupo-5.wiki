@@ -19,7 +19,7 @@
 
 ## História plenejada da Sprint
 |  Caso de uso | Tarefa |  Issues  |   Pontos  |   Responsável |  Status  |
-| --- | ---- | 
+| --- | --- | --- | --- | --- | --- |
 | Anthony | Desenvolvedor e Líder | 
 | Alan | Desenvolvedor | 
 | Douglas | Desenvolvedor | 
