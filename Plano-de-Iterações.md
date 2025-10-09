@@ -25,3 +25,7 @@
 | Cadastro | Cadastro de residência | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/1 |  |  Em andamento |
 | Cadastro | Cadastro de condomínio | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/11 |  |  Em andamento | 
 | Cadastro | Cadastro do ponto de coleta | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/21 |  | Em andamento |
+| Aut/Cad | Desenv. das telas | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/28 | | Em andamento |
+| Aut/Cad | Consumir API's | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/29 | | Em andamento |
+
+
