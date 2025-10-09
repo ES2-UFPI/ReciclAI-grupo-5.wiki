@@ -20,7 +20,7 @@
 ## História plenejada da Sprint
 |  Caso de uso | Tarefa |  Issues  |   Pontos  |   Responsável |  Status  |
 | --- | --- | --- | --- | --- | --- |
-| Autenticação | Login | https://github.com/orgs/ES2-UFPI/projects/92?pane=issue&itemId=132390806 | 5  | Anthony  |  Em andamento  |
+| Autenticação | Login | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/24 | 5  | Anthony  |  Em andamento  |
 | Autenticação | Logout | 
 | Douglas | Desenvolvedor | 
 | Guilherme | Desenvolvedor |
