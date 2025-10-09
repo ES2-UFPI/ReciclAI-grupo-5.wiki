@@ -8,3 +8,12 @@
 | Duração | 13 dias | 
 | Pontos |  |
 | Líder da sprint | Anthony Amorim |   
+
+## Papéis
+|  Nome | Papel |
+| --- | ---- | 
+| Anthony | Desenvolvedor e Líder | 
+| Alan | Desenvolvedor | 
+| Douglas | Desenvolvedor | 
+| Guilherme | Desenvolvedor |
+ 
