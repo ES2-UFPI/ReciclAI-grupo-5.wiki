@@ -1,9 +1,10 @@
 # 1º Iteração
 
-
+# Informações Gerais da Sprint
 |  Descrição | Valores |
 | --- | ---- | 
 | Data de ínicio | 09/10/25 | 
 | Data de término | 21/10/25 | 
-| Total de pontos | 13 dias | 
+| Duração | 13 dias | 
+| Pontos |  |
 | Líder da sprint | Anthony Amorim |   
