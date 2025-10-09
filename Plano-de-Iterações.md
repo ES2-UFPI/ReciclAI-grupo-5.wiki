@@ -1,6 +1,6 @@
 # 1º Iteração
 
-# Informações Gerais da Sprint
+## Informações Gerais da Sprint
 |  Descrição | Valores |
 | --- | ---- | 
 | Data de ínicio | 09/10/25 | 
