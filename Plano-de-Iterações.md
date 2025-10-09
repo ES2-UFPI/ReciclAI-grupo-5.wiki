@@ -22,10 +22,10 @@
 | --- | --- | --- | --- | --- | --- |
 | Autenticação | Login | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/24 | 5  | Anthony  |  Em andamento  |
 | Autenticação | Logout | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/25 | 5 | Anthony | Em andamento | 
-| Cadastro | Cadastro de residência | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/1 | 5 |  Em andamento |
-| Cadastro | Cadastro de condomínio | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/11 | 5 |  Em andamento | 
-| Cadastro | Cadastro do ponto de coleta | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/21 | 5 | Em andamento |
-| Aut/Cad | Desenv. das telas | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/28 | 8 | Em andamento |
-| Aut/Cad | Consumir API's | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/29 | 7 | Em andamento |
+| Cadastro | Cadastro de residência | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/1 | 5 | | Em andamento |
+| Cadastro | Cadastro de condomínio | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/11 | 5 | | Em andamento | 
+| Cadastro | Cadastro do ponto de coleta | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/21 | 5 | | Em andamento |
+| Aut/Cad | Desenv. das telas | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/28 | 8 | | Em andamento |
+| Aut/Cad | Consumir API's | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/29 | 7 | | Em andamento |
 
 
