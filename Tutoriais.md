@@ -191,8 +191,11 @@ Este HTML final é enviado de volta ao navegador do usuário.
 
 5. Resumo
 
-
-
+Componente | Nome do Arquivo (Exemplo) | O Que Faz? | Como se Conecta?
+-- | -- | -- | --
+URL | urls.py | É o roteador. Mapeia o caminho da URL ($\text{/homepage/}$) para uma função específica (a View). | Diz ao Django Qual View chamar.
+VIEW | views.py | É a lógica de negócios. Pega a requisição, coleta os dados (no seu exemplo, a variável olá) e empacota-os no dicionário context. | Diz ao Django Qual Template usar e Quais dados enviar para ele.
+TEMPLATE | homepage.html | É o design. Recebe os dados da View e usa a sintaxe de tags de template ({{frase}}) para exibi-los ao usuário. | Usa a chave do dicionário (frase) para exibir seu valor.
 
 
 
