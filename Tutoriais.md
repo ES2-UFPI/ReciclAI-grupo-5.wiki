@@ -2,6 +2,9 @@
 
 ## Preparação do ambiente de desenvolvimento.
 
+0. Se você está usando o sistema operacional Linux, que é o que está sendo utilizado nesse tutorial, o Python já vem instalado por padrão. No entanto, você deve instalar o pip com o seguinte comando: 'sudo apt install python3-pip'. O pip é o gerenciador de pacotes padrão do Python, é através dele que você vai conseguir instalar o Django, por exemplo.
+
+
 1. _Crie um ambiente virtual._
 
 Por que usar um ambiente virtual? Um ambiente virtual isola as dependências do seu projeto, evitando eventuais conflitos.
@@ -14,4 +17,10 @@ python -m venv 'nome_do_ambiente'
 source nome_do_ambiente/bin/activate
 deactivate
 ```
+
+Lembrando que esses são os comandos para o sistema opercional 'LINUX'.
+
+2. Instalação das dependências
+
+
 
