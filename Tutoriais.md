@@ -122,9 +122,70 @@ urlpatterns = [
 3. Aprofundando na arquitetura MVT
 
 Segue alguns links com a explicação das seguintes camadas: Model, View e Template
-"https://github.com/ES2-UFPI/ReciclAI-grupo-5/wiki/Defini%C3%A7%C3%A3o-Arquitetural-do-Sistema"
-"https://diandrasilva.medium.com/como-funciona-a-arquitetura-mtv-django-86af916f1f63"
-"https://www.freecodecamp.org/news/how-django-mvt-architecture-works/" 
+- "https://github.com/ES2-UFPI/ReciclAI-grupo-5/wiki/Defini%C3%A7%C3%A3o-Arquitetural-do-Sistema"
+- "https://diandrasilva.medium.com/como-funciona-a-arquitetura-mtv-django-86af916f1f63"
+- "https://www.freecodecamp.org/news/how-django-mvt-architecture-works/" 
+
+4. Exemplo em código
+
+A partir de agora, fica um pouco mais complexo. 
+Para facilitar, assista o seguinte vídeo do tutorial: 
+"https://drive.google.com/file/d/1lkvDlCspy46dNWhDAsl5CIP69Emsk1dA/view?usp=sharing"
+
+Aqui está um passo a passo de como entender como tudo funciona:
+
+Passo 1: O Usuário Acessa o Endereço (O papel do urls.py)
+Um usuário digita o endereço da sua homepage no navegador (ex: http://seusite.com/homepage/).
+
+O Django recebe a requisição e consulta o seu arquivo de URLs (urlpatterns no seu código).
+
+Ele encontra a linha:
+
+Python
+
+path('homepage/', views.homepage),
+Tradução: "Se o caminho for homepage/, chame a função chamada homepage que está no módulo views."
+
+O Django, então, passa a requisição para a função views.homepage.
+
+Passo 2: A Lógica da Página é Executada (O papel do views.py)
+A função homepage(request) é chamada e recebe o objeto request.
+
+Dentro da função, a sua lógica é executada:
+
+Python
+
+olá = 'seja bem vindo ao meu website!'
+context = {'frase': olá}
+Aqui, você está preparando os dados que quer mostrar na página. Você cria um dicionário de contexto chamado context, onde a chave é 'frase' e o valor é a sua mensagem.
+
+A função retorna:
+
+Python
+
+return render(request, 'recicla/homepage.html', context)
+Tradução: "Pegue o template em 'recicla/homepage.html' e, antes de enviá-lo de volta ao usuário, insira os dados do dicionário context nele."
+
+Passo 3: Os Dados São Inseridos no Visual (O papel do .html)
+O Django abre o arquivo HTML.
+
+Ele encontra a tag de template {{frase}}.
+
+O Django substitui a tag {{frase}} pelo valor associado à chave 'frase' que veio do seu context no views.py (que é a string 'seja bem vindo ao meu website!').
+
+O HTML final gerado fica assim:
+
+HTML
+
+<html>
+
+    <h1> Homepage! </h1>
+
+    <p>  seja bem vindo ao meu website!  </p>
+
+</html>
+Este HTML final é enviado de volta ao navegador do usuário.
+
 
 
 
