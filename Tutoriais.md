@@ -103,6 +103,11 @@ Adicionei o APP 'recicla' a lista de apps do Project.
 ```[Python]
 "python manage.py migrate"
 ```
+
+```[Python]
+
+```
+
  - Adicione o arquivo urls.py a pasta do seu APP.
 
 - Por fim, inclua as urls do seu APP no seu projeto como um todo, executando as seguintes linhas de código no arquivo urls.py do Project. 
@@ -129,10 +134,10 @@ Segue alguns links com a explicação das seguintes camadas: Model, View e Templ
 4. Exemplo em código
 
 A partir de agora, fica um pouco mais complexo. 
-Para facilitar, assista o seguinte vídeo do tutorial: 
+Para facilitar, assista o seguinte vídeo do tutorial para entender como foi codificado: 
 "https://drive.google.com/file/d/1lkvDlCspy46dNWhDAsl5CIP69Emsk1dA/view?usp=sharing"
 
-Aqui está um passo a passo de como entender como tudo funciona:
+Aqui está um passo a passo de como entender como tudo se conecta:
 
 Passo 1: O Usuário Acessa o Endereço (O papel do urls.py)
 Um usuário digita o endereço da sua homepage no navegador (ex: http://seusite.com/homepage/).
@@ -143,7 +148,10 @@ Ele encontra a linha:
 
 Python
 
+```[Python]
 path('homepage/', views.homepage),
+```
+
 Tradução: "Se o caminho for homepage/, chame a função chamada homepage que está no módulo views."
 
 O Django, então, passa a requisição para a função views.homepage.
@@ -155,13 +163,17 @@ Dentro da função, a sua lógica é executada:
 
 Python
 
+```[Python]
 olá = 'seja bem vindo ao meu website!'
 context = {'frase': olá}
-Aqui, você está preparando os dados que quer mostrar na página. Você cria um dicionário de contexto chamado context, onde a chave é 'frase' e o valor é a sua mensagem.
+```
+
+Aqui, você está preparando os dados que quer mostrar na página. Você cria um dicionário de contexto chamado context, onde a chave é 'frase' e o valor é a sua mensagem. Faça de conta que essa mensagem veio do banco de dados!
 
 A função retorna:
 
 Python
+
 
 return render(request, 'recicla/homepage.html', context)
 Tradução: "Pegue o template em 'recicla/homepage.html' e, antes de enviá-lo de volta ao usuário, insira os dados do dicionário context nele."
