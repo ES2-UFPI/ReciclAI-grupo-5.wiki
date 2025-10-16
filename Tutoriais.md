@@ -105,6 +105,20 @@ Adicionei o APP 'recicla' a lista de apps do Project.
 ```
  - Adicione o arquivo urls.py a pasta do seu APP.
 
+- Por fim, inclua as urls do seu APP no seu projeto como um todo, executando as seguintes linhas de código no arquivo urls.py do Project. 
+
+```[Python]
+"from django.contrib import admin
+from django.urls import path, **include**
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    **path('', include('recicla.urls')),**
+]
+
+"
+```
+
 
 
 
