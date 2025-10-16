@@ -9,9 +9,9 @@ Digamos que você tenha um projeto A que usa a biblioteca 'requests v1.0' e um p
 
 Execute os seguintes comandos para criar, ativar e desativar um ambiente virtual:
 
-'''python -m venv 'nome_do_ambiente'
-   source nome_do_ambiente/bin/activate
-   deactivate
+python -m venv 'nome_do_ambiente'
+source nome_do_ambiente/bin/activate
+deactivate
 
 
 
