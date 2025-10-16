@@ -80,7 +80,7 @@ Resumidamente:
 
 2. Configurar o projeto/app
 
-Você deve adicionar o app na lista de apps do arquivo settings.py do seu project. 
+- Você deve adicionar o app na lista de apps do arquivo settings.py do seu project. 
 Segue exemplo:
 
 ```[Python]
@@ -97,11 +97,14 @@ INSTALLED_APPS = [
 
 ```
 Adicionei o APP 'recicla' a lista de apps do Project. 
-Por fim, com o ambiente virtual ativado, execute o seguinte comando:
+
+- Com o ambiente virtual ativado, execute o seguinte comando:
 
 ```[Python]
 "python manage.py migrate"
 ```
+ - Adicione o arquivo urls.py a pasta do seu APP.
+
 
 
 
