@@ -20,7 +20,9 @@ deactivate
 
 Lembrando que esses são os comandos para o sistema opercional 'LINUX'.
 
-2. Instalação das dependências
+2. Instalar as dependências.
+
+Uma vez que você já tenha o Python e o Pip instalados, ative o seu ambiente virtual e digite pip install Django no Terminal.
 
 
 
