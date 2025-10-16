@@ -161,8 +161,6 @@ A função homepage(request) é chamada e recebe o objeto request.
 
 Dentro da função, a sua lógica é executada:
 
-Python
-
 ```[Python]
 olá = 'seja bem vindo ao meu website!'
 context = {'frase': olá}
@@ -172,10 +170,9 @@ Aqui, você está preparando os dados que quer mostrar na página. Você cria um
 
 A função retorna:
 
-Python
-
-
+```[Python]
 return render(request, 'recicla/homepage.html', context)
+```
 Tradução: "Pegue o template em 'recicla/homepage.html' e, antes de enviá-lo de volta ao usuário, insira os dados do dicionário context nele."
 
 Passo 3: Os Dados São Inseridos no Visual (O papel do .html)
@@ -196,6 +193,7 @@ HTML
     <p>  seja bem vindo ao meu website!  </p>
 
 </html>
+
 Este HTML final é enviado de volta ao navegador do usuário.
 
 
