@@ -4,8 +4,8 @@
 |  Descrição | Valores |
 | --- | ---- | 
 | Data de ínicio | 09/10/25 | 
-| Data de término | 21/10/25 | 
-| Duração | 13 dias | 
+| Data de término | 23/10/25 | 
+| Duração | 15 dias | 
 | Pontos | 40 |
 | Líder da sprint | Anthony Amorim |   
 
