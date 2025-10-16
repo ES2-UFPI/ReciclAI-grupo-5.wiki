@@ -24,7 +24,7 @@ Lembrando que esses são os comandos para o sistema opercional 'LINUX'.
 
 Uma vez que você já tenha o Python e o Pip instalados, ative o seu ambiente virtual e digite pip install Django no Terminal. Você instalou o Django! 
 
-3. Passos iniciais do Django.
+3. Teste do Framework.
 
 Entre no diretório que seu ambiente virtual está. 
 Ative ele. 
