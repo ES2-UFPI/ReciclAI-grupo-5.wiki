@@ -22,7 +22,25 @@ Lembrando que esses são os comandos para o sistema opercional 'LINUX'.
 
 2. Instalar as dependências.
 
-Uma vez que você já tenha o Python e o Pip instalados, ative o seu ambiente virtual e digite pip install Django no Terminal.
+Uma vez que você já tenha o Python e o Pip instalados, ative o seu ambiente virtual e digite pip install Django no Terminal. Você instalou o Django! 
+
+3. Passos iniciais do Django.
+
+Entre no diretório que seu ambiente virtual está. 
+Ative ele. 
+Agora, digite no terminal o seguinte comando: 
+
+```[Python]
+"django-admin startproject 'nome_do_seu_projeto'
+```
+
+Parabéns, você criou seu primeiro projeto Django!
+
+
+
+
+
+
 
 
 
