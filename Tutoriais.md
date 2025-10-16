@@ -58,7 +58,13 @@ O tutorial em vídeo é um pouco mais completo.
 
 ## Dando os primeiros passos no framework...
 
-1. Uma vez que você criou o seu projeto, está na hora de criar seu 'app' com o comando "django-admin startapp 'nome_do_app'"
+1. Criar o app
+
+Uma vez que você criou o seu projeto, está na hora de criar seu 'app' com o comando 
+
+```[Python]
+"django-admin startapp 'nome_do_seu_app'"
+```
 
 Mas antes, o que é um Projeto? O que é um App? Veja a seguinte analogia:
 
@@ -69,8 +75,37 @@ Os apps são os componentes modulares que fazem coisas específicas, como o sist
 Você pode tirar o sistem de navegação (um App) e colocá-lo em outro carro(outro Projeto), mas não pode tirar o chassi(o Projeto) e reutilizá-lo em outro lugar.
 
 Resumidamente: 
-1. você terá um Project por site
-2. você terá vários Apps dentro desse Project, cada um cuidando de uma área funcional(Ex: users, products, orders)
+- você terá um Project por site
+- você terá vários Apps dentro desse Project, cada um cuidando de uma área funcional(Ex: users, products, orders)
+
+2. Configurar o projeto/app
+
+Você deve adicionar o app na lista de apps do arquivo settings.py do seu project. 
+Segue exemplo:
+
+```[Python]
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+
+    'recicla',
+]
+
+```
+Adicionei o APP 'recicla' a lista de apps do Project. 
+Por fim, com o ambiente virtual ativado, execute o seguinte comando:
+
+```[Python]
+"python manage.py migrate"
+```
+
+
+
+
 
 
 
