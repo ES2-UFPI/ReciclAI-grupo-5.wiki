@@ -109,11 +109,11 @@ Adicionei o APP 'recicla' a lista de apps do Project.
 
 ```[Python]
 "from django.contrib import admin
-from django.urls import path, **include**
+from django.urls import path, *include*
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    **path('', include('recicla.urls')),**
+    *path('', include('recicla.urls')),*
 ]
 
 "
