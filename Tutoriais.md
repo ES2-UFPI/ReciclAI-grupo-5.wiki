@@ -15,6 +15,10 @@ python -m venv 'nome_do_ambiente'
 source nome_do_ambiente/bin/activate
 deactivate
 
-'''
 
+\```[python]
+python -m venv 'nome_do_ambiente'
+source nome_do_ambiente/bin/activate
+deactivate
+\```
 
