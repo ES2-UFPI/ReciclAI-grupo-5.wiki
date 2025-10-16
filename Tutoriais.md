@@ -31,10 +31,21 @@ Ative ele.
 Agora, digite no terminal o seguinte comando: 
 
 ```[Python]
-"django-admin startproject 'nome_do_seu_projeto'
+"django-admin startproject 'nome_do_seu_projeto'"
 ```
 
 Parabéns, você criou seu primeiro projeto Django!
+Agora, vamos testar se deu tudo certo.
+
+Ative seu ambiente virtual e vá para o diretório que você criou o seu projeto. Tenha certeza que você está com o ambiente virtual ativo e que você esteja no diretório que o arquivo 'manage.py' está. 
+
+Agora, digite no terminal o seguinte comando:
+
+```[Python]
+"python manage.py runserver"
+```
+Deve aparecer várias linhas no seu terminal, uma delas contendo uma URL. Copie essa URL e cole no navegador. 
+Se aparecer uma tela do Django, funcionou! 
 
 
 
