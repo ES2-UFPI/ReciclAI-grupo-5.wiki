@@ -146,8 +146,6 @@ O Django recebe a requisição e consulta o seu arquivo de URLs (urlpatterns no 
 
 Ele encontra a linha:
 
-Python
-
 ```[Python]
 path('homepage/', views.homepage),
 ```
@@ -173,6 +171,7 @@ A função retorna:
 ```[Python]
 return render(request, 'recicla/homepage.html', context)
 ```
+
 Tradução: "Pegue o template em 'recicla/homepage.html' e, antes de enviá-lo de volta ao usuário, insira os dados do dicionário context nele."
 
 Passo 3: Os Dados São Inseridos no Visual (O papel do .html)
@@ -184,8 +183,7 @@ O Django substitui a tag {{frase}} pelo valor associado à chave 'frase' que vei
 
 O HTML final gerado fica assim:
 
-HTML
-
+```[Python]
 <html>
 
     <h1> Homepage! </h1>
@@ -193,7 +191,7 @@ HTML
     <p>  seja bem vindo ao meu website!  </p>
 
 </html>
-
+```
 Este HTML final é enviado de volta ao navegador do usuário.
 
 
