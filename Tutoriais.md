@@ -103,11 +103,6 @@ Adicionei o APP 'recicla' a lista de apps do Project.
 ```[Python]
 "python manage.py migrate"
 ```
-
-```[Python]
-
-```
-
  - Adicione o arquivo urls.py a pasta do seu APP.
 
 - Por fim, inclua as urls do seu APP no seu projeto como um todo, executando as seguintes linhas de código no arquivo urls.py do Project. 
@@ -193,6 +188,8 @@ O HTML final gerado fica assim:
 </html>
 ```
 Este HTML final é enviado de volta ao navegador do usuário.
+
+5. Resumo
 
 
 
