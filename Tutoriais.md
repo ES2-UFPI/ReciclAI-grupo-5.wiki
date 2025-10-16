@@ -48,13 +48,17 @@ Deve aparecer várias linhas no seu terminal, uma delas contendo uma URL.
 Copie essa URL e cole no navegador. 
 Se aparecer uma tela do Django, funcionou! 
 
+Para desativar o servidor, apenas digital "ctrl + c".
+
 
 Caso você queira ver um vídeo desse tutorial, segue o link:
  "https://drive.google.com/file/d/1EQ77sFEPqRcvksauQOiQA2To0qc73MRg/view?usp=sharing"
 
 O tutorial em vídeo é um pouco mais completo.
 
-## Aprofundando um pouco mais no framework
+## Dando os primeiros passos no framework...
+
+
 
 
 
