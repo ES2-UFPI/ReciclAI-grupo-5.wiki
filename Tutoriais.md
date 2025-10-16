@@ -58,7 +58,19 @@ O tutorial em vídeo é um pouco mais completo.
 
 ## Dando os primeiros passos no framework...
 
+1. Uma vez que você criou o seu projeto, está na hora de criar seu 'app' com o comando "django-admin startapp 'nome_do_app'"
 
+Mas antes, o que é um Projeto? O que é um App? Veja a seguinte analogia:
+
+O projeto é o chassi, o motor principal e sistema de gerenciamentro central. Ele define como tudo deve funcionar em conjunto. 
+
+Os apps são os componentes modulares que fazem coisas específicas, como o sistema de navegação GPS, o painel de controle do ar-condicionado etc.
+
+Você pode tirar o sistem de navegação (um App) e colocá-lo em outro carro(outro Projeto), mas não pode tirar o chassi(o Projeto) e reutilizá-lo em outro lugar.
+
+Resumidamente: 
+1. você terá um Project por site
+2. você terá vários Apps dentro desse Project, cada um cuidando de uma área funcional(Ex: users, products, orders)
 
 
 
