@@ -119,6 +119,12 @@ urlpatterns = [
 "
 ```
 
+3. Aprofundando na arquitetura MVT
+
+Segue alguns links com a explicação das seguintes camadas: Model, View e Template
+"https://github.com/ES2-UFPI/ReciclAI-grupo-5/wiki/Defini%C3%A7%C3%A3o-Arquitetural-do-Sistema"
+"https://diandrasilva.medium.com/como-funciona-a-arquitetura-mtv-django-86af916f1f63"
+"https://www.freecodecamp.org/news/how-django-mvt-architecture-works/" 
 
 
 
