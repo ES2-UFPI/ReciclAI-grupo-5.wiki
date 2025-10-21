@@ -49,8 +49,17 @@ Uma explicação para contêiner seria uma caixa padronizada e selada que empaco
 
 
 # Diagrama de implantação
+Na implantação do __ReciclaAí__, o Frontend (HTML, CSS, JavaScript e Bootstrap) é executado diretamente no navegador do usuário, após ele acessar o endereço da aplicação.
 
+As páginas são renderizadas pelo __Django__, que atua tanto como servidor web quanto como backend da aplicação, enviando o conteúdo dinâmico ao navegador através do __HTTPS__ (garantindo comunicação segura).
 
+No __Backend (Python e Django)__, temos todo o processamento lógico do sistema, incluindo autenticação, gerenciamento de cadastros (cidadãos, coletores e recicladoras), exibição de pontos de coleta e cálculo de recompensas. Ele se comunica com o __Banco de Dados PostgreSQL__, que realiza o armazenamento persistente das informações.
+
+O sistema também integra serviços externos, como __APIs de Geolocalização__ (para exibir e calcular rotas entre cidadãos, coletores e recicladoras) e serviços de notificação, que permitem o envio de alertas sobre novas coletas, recompensas ou atualizações no sistema.
+
+Essa disposição de funcionalidades garante uma boa __distribuição de responsabilidades e comunicação segura__ entre as camadas da aplicação, permitindo que o sistema cresça de forma organizada, mantenha boa performance e ofereça uma experiência satisfatória aos usuários.
+
+![alt text](Diagrama_de_Implantação.png)
 
  
 
