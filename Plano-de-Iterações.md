@@ -43,6 +43,7 @@
 | Autenticação/Cadastro | Desenvolvimento das telas | [#28](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/28) | 8 | Douglas | - [ ] |
 | Autenticação/Cadastro | Consumo das APIs | [#29](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/29) | 7 | Alan | - [ ] |
 
+
 ---
 
 ## Avaliação de Desempenho
