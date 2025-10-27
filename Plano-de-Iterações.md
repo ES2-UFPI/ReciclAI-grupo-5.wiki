@@ -1,50 +1,88 @@
-# 1º Iteração
+# 1ª Iteração
+
+## Sumário
+- [Informações Gerais da Sprint](#informações-gerais-da-sprint)
+- [Papéis da Equipe](#papéis-da-equipe)
+- [Histórias Planejadas da Sprint](#histórias-planejadas-da-sprint)
+- [Avaliação de Desempenho](#avaliação-de-desempenho)
+- [Sprint Review](#sprint-review)
+- [Sprint Retrospective](#sprint-retrospective)
+- [Observações Finais](#observações-finais)
+
+---
 
 ## Informações Gerais da Sprint
-|  Descrição | Valores |
-| --- | ---- | 
-| Data de ínicio | 09/10/25 | 
-| Data de término | 23/10/25 | 
-| Duração | 15 dias | 
-| Pontos | 40 |
-| Líder da sprint | Anthony Amorim |   
+| **Descrição** | **Valores** |
+|----------------|-------------|
+| **Data de início** | 09/10/2025 |
+| **Data de término** | 23/10/2025 |
+| **Duração** | 15 dias |
+| **Pontos totais** | 40 |
+| **Líder da sprint** | Anthony Amorim |
 
-## Papéis
-|  Nome | Papel |
-| --- | ---- | 
-| Anthony | Desenvolvedor e Líder | 
-| Alan | Desenvolvedor | 
-| Douglas | Desenvolvedor | 
+---
+
+## Papéis da Equipe
+| **Nome** | **Papel** |
+|-----------|------------|
+| Anthony | Desenvolvedor e Líder |
+| Alan | Desenvolvedor |
+| Douglas | Desenvolvedor |
 | Guilherme | Desenvolvedor |
 
-## História plenejada da Sprint
-|  Caso de uso | Tarefa |  Issues  |   Pontos  |   Responsável |  Status  |
-| --- | --- | --- | --- | --- | --- |
-| Autenticação | Login | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/24 | 5  | Anthony  |  Em andamento  |
-| Autenticação | Logout | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/25 | 5 | Anthony | Em andamento | 
-| Cadastro | Cadastro de residência | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/1 | 5 | Anthony | Em andamento |
-| Cadastro | Cadastro de condomínio | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/11 | 5 | Guilherme | Em andamento | 
-| Cadastro | Cadastro do ponto de coleta | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/21 | 5 | Guilherme | Em andamento |
-| Aut/Cad | Desenv. das telas | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/28 | 8 | Douglas | Em andamento |
-| Aut/Cad | Consumir API's | https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/29 | 7 | Alan | Em andamento |
+---
 
-# Avaliação de Desempenho
+## Histórias Planejadas da Sprint
+| **Caso de Uso** | **Tarefa** | **Issues** | **Pontos** | **Responsável** | **Finalizada** |
+|------------------|-------------|-------------|--------------|------------------|----------------|
+| Autenticação | Login | [#24](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/24) | 5 | Anthony | [ ] |
+| Autenticação | Logout | [#25](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/25) | 5 | Anthony | [ ] |
+| Cadastro | Cadastro de residência | [#1](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/1) | 5 | Anthony | [ ] |
+| Cadastro | Cadastro de condomínio | [#11](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/11) | 5 | Guilherme | [ ] |
+| Cadastro | Cadastro do ponto de coleta | [#21](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/21) | 5 | Guilherme | [ ] |
+| Autenticação/Cadastro | Desenvolvimento das telas | [#28](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/28) | 8 | Douglas | [ ] |
+| Autenticação/Cadastro | Consumo das APIs | [#29](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/29) | 7 | Alan | [ ] |
 
-Aluno | O que realizou | Nota
--- | -- | -- 
-Anthony | Fez todas as issues do back-end, fez mockups das páginas front-end | 3
-Guilherme | Estudou o framework Django | 0.4
-Douglas | Se responsabilizou quanto a criação de telas | 0.3
-Alan | Estudou o framework Django | 0.3
+---
 
-# Sprint Review
+## Avaliação de Desempenho
+| **Aluno** | **O que realizou** | **Nota** |
+|------------|--------------------|-----------|
+| **Anthony** | Desenvolveu todas as *issues* do back-end e criou os *mockups* do front-end | 3.0 |
+| **Guilherme** | Estudou o framework **Django** | 0.4 |
+| **Douglas** | Responsável pela criação das telas | 0.3 |
+| **Alan** | Estudou o framework **Django** | 0.3 |
 
-- O que foi planejado?
-- O que foi implementado?
-- Sprint Retrospective
--- Problemas
--- Ações
+---
 
+## Sprint Review
 
+### O que foi planejado
+- Desenvolvimento das funcionalidades de autenticação (login e logout);  
+- Implementação dos cadastros (residência, condomínio e ponto de coleta);  
+- Criação das telas de autenticação e cadastro;  
+- Integração com as APIs do sistema.  
 
+### O que foi implementado
+- Funcionalidades em desenvolvimento.  
+- Telas e endpoints principais parcialmente concluídos.  
 
+---
+
+## Sprint Retrospective
+
+### Problemas Identificados
+- Dificuldade inicial com o framework **Django**;  
+- Comunicação entre os membros precisa ser aprimorada;  
+- Ajustes no cronograma devido ao aprendizado de novas tecnologias.  
+
+### Ações de Melhoria
+- Realizar estudos coletivos sobre Django;  
+- Promover reuniões de alinhamento mais frequentes;  
+- Planejar as próximas sprints com mais detalhamento.  
+
+---
+
+## Observações Finais
+Esta iteração focou na base do projeto, com a equipe adquirindo familiaridade com o framework e definindo a estrutura das funcionalidades principais.  
+A próxima sprint buscará consolidar as implementações e iniciar os testes integrados.
