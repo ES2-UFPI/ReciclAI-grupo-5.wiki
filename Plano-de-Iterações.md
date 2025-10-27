@@ -35,13 +35,13 @@
 ## Histórias Planejadas da Sprint
 | **Caso de Uso** | **Tarefa** | **Issues** | **Pontos** | **Responsável** | **Finalizada** |
 |------------------|-------------|-------------|--------------|------------------|----------------|
-| Autenticação | Login | [#24](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/24) | 5 | Anthony | - [x] |
-| Autenticação | Logout | [#25](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/25) | 5 | Anthony | - [x] |
-| Cadastro | Cadastro de residência | [#1](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/1) | 5 | Anthony | - [ ] |
-| Cadastro | Cadastro de condomínio | [#11](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/11) | 5 | Guilherme | - [ ] |
-| Cadastro | Cadastro do ponto de coleta | [#21](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/21) | 5 | Guilherme | - [ ] |
-| Autenticação/Cadastro | Desenvolvimento das telas | [#28](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/28) | 8 | Douglas | - [ ] |
-| Autenticação/Cadastro | Consumo das APIs | [#29](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/29) | 7 | Alan | - [ ] |
+| Autenticação | Login | [#24](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/24) | 5 | Anthony | [x] |
+| Autenticação | Logout | [#25](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/25) | 5 | Anthony | [x] |
+| Cadastro | Cadastro de residência | [#1](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/1) | 5 | Anthony | [ ] |
+| Cadastro | Cadastro de condomínio | [#11](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/11) | 5 | Guilherme | [ ] |
+| Cadastro | Cadastro do ponto de coleta | [#21](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/21) | 5 | Guilherme | [ ] |
+| Autenticação/Cadastro | Desenvolvimento das telas | [#28](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/28) | 8 | Douglas | [ ] |
+| Autenticação/Cadastro | Consumo das APIs | [#29](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/29) | 7 | Alan | [ ] |
 
 
 ---
