@@ -87,3 +87,32 @@
 ## Observações Finais
 Esta iteração focou na base do projeto, com a equipe adquirindo familiaridade com o framework e definindo a estrutura das funcionalidades principais.  
 A próxima sprint buscará consolidar as implementações e iniciar os testes integrados.
+
+# 2ª Iteração
+
+## Informações Gerais da Sprint
+| **Descrição** | **Valores** |
+|----------------|-------------|
+| **Data de início** | 06/11/2025 |
+| **Data de término** | 26/11/2025 |
+| **Duração** | 20 dias |
+| **Pontos totais** |  |
+| **Líder da sprint** | [Guilherme Oliveira Desidério](https://github.com/guidesiderio) |
+
+---
+
+## Papéis da Equipe
+| **Nome** | **Papel** |
+|-----------|------------|
+| **Guilherme** | Líder da sprint e desenvolvedor |
+| **Anthony** | Desenvolvedor |
+| **Douglas** | Desenvolvedor |
+| **Alan** | Desenvolvedor |
+
+---
+
+## Histórias Planejadas da Sprint
+| **Caso de Uso** | **Tarefa** | **Issues** | **Pontos** | **Finalizada** |
+|------------------|-------------|-------------|--------------|----------------|
+
+
