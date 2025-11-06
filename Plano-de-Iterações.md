@@ -1,14 +1,5 @@
 # 1ª Iteração
 
-## Sumário
-- [Informações Gerais da Sprint](#informações-gerais-da-sprint)
-- [Papéis da Equipe](#papéis-da-equipe)
-- [Histórias Planejadas da Sprint](#histórias-planejadas-da-sprint)
-- [Avaliação de Desempenho](#avaliação-de-desempenho)
-- [Sprint Review](#sprint-review)
-- [Sprint Retrospective](#sprint-retrospective)
-- [Observações Finais](#observações-finais)
-
 ---
 
 ## Informações Gerais da Sprint
@@ -88,6 +79,8 @@
 Esta iteração focou na base do projeto, com a equipe adquirindo familiaridade com o framework e definindo a estrutura das funcionalidades principais.  
 A próxima sprint buscará consolidar as implementações e iniciar os testes integrados.
 
+---
+
 # 2ª Iteração
 
 ## Informações Gerais da Sprint
@@ -114,5 +107,7 @@ A próxima sprint buscará consolidar as implementações e iniciar os testes in
 ## Histórias Planejadas da Sprint
 | **Caso de Uso** | **Tarefa** | **Issues** | **Pontos** | **Finalizada** |
 |------------------|-------------|-------------|--------------|----------------|
+
+---
 
 
