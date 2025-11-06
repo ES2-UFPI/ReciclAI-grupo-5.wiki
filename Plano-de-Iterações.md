@@ -89,7 +89,7 @@ A próxima sprint buscará consolidar as implementações e iniciar os testes in
 | **Data de início** | 06/11/2025 |
 | **Data de término** | 26/11/2025 |
 | **Duração** | 20 dias |
-| **Pontos totais** |  |
+| **Pontos totais** | 45 |
 | **Líder da sprint** | [Guilherme Oliveira Desidério](https://github.com/guidesiderio) |
 
 ---
@@ -107,7 +107,14 @@ A próxima sprint buscará consolidar as implementações e iniciar os testes in
 ## Histórias Planejadas da Sprint
 | **Caso de Uso** | **Tarefa** | **Issues** | **Pontos** | **Finalizada** |
 |------------------|-------------|-------------|--------------|----------------|
+| **Cidadão** | Registrar resíduos | [#39](https://github.com/guidesiderio/reciclai/issues/39) | 8 | [ ] |
+| **Cidadão** | Visualizar status das solicitações de coleta | [#40](https://github.com/guidesiderio/reciclai/issues/40) | 8 | [ ] |
+| **Coletor** | Visualizar e aceitar coletas pendentes | [#41](https://github.com/guidesiderio/reciclai/issues/41) | 8 | [ ] |
+| **Recicladora** | Registrar recebimento de resíduos | [#42](https://github.com/guidesiderio/reciclai/issues/42) | 8 | [ ] |
+| **Sistema** | Criar dashboards e redirecionamentos por tipo de usuário | [#43](https://github.com/guidesiderio/reciclai/issues/43) | 6 | [ ] |
+| **Sistema** | Configurar base de testes automatizados (views e models) | [#44](https://github.com/guidesiderio/reciclai/issues/44) | 7 | [ ] |
 
 ---
+
 
 
