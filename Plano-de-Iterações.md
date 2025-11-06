@@ -107,7 +107,7 @@ A próxima sprint buscará consolidar as implementações e iniciar os testes in
 ## Histórias Planejadas da Sprint
 | **Caso de Uso** | **Tarefa** | **Issues** | **Pontos** | **Finalizada** |
 |------------------|-------------|-------------|--------------|----------------|
-| **Gerador** | Registrar resíduos | [#39](https://github.com/guidesiderio/reciclai/issues/39) | 8 | [ ] |
+| **Gerador** | Registrar resíduos | [#53](https://github.com/guidesiderio/reciclai/issues/53) [#54](https://github.com/guidesiderio/reciclai/issues/54) [#55](https://github.com/guidesiderio/reciclai/issues/55)| 8 | [ ] |
 | **Gerador** | Visualizar status das solicitações de coleta | [#40](https://github.com/guidesiderio/reciclai/issues/40) | 8 | [ ] |
 | **Coletor** | Visualizar e aceitar coletas pendentes | [#41](https://github.com/guidesiderio/reciclai/issues/41) | 8 | [ ] |
 | **Recicladora** | Registrar recebimento de resíduos | [#42](https://github.com/guidesiderio/reciclai/issues/42) | 8 | [ ] |
