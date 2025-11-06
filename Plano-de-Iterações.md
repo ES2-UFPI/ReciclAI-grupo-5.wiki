@@ -111,7 +111,7 @@ A próxima sprint buscará consolidar as implementações e iniciar os testes in
 | **Cidadão** | Visualizar status das solicitações de coleta | [#40](https://github.com/guidesiderio/reciclai/issues/40) | 8 | [ ] |
 | **Coletor** | Visualizar e aceitar coletas pendentes | [#41](https://github.com/guidesiderio/reciclai/issues/41) | 8 | [ ] |
 | **Recicladora** | Registrar recebimento de resíduos | [#42](https://github.com/guidesiderio/reciclai/issues/42) | 8 | [ ] |
-| **Sistema** | Criar dashboards e redirecionamentos por tipo de usuário | [#43](https://github.com/guidesiderio/reciclai/issues/43) | 6 | [ ] |
+| **Sistema** | Criar dashboards e redirecionamentos por tipo de usuário | [#44][#45][#46][#47][#48][#49](https://github.com/guidesiderio/reciclai/issues/43) | 6 | [ ] |
 | **Sistema** | Configurar base de testes automatizados (views e models) | [#44](https://github.com/guidesiderio/reciclai/issues/44) | 7 | [ ] |
 
 ---
