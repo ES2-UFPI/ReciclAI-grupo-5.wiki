@@ -87,7 +87,7 @@ A próxima sprint buscará consolidar as implementações e iniciar os testes in
 | **Descrição** | **Valores** |
 |----------------|-------------|
 | **Data de início** | 06/11/2025 |
-| **Data de término** | 26/11/2025 |
+| **Data de término** | 25/11/2025 |
 | **Duração** | 20 dias |
 | **Pontos totais** | 45 |
 | **Líder da sprint** | [Guilherme Oliveira Desidério](https://github.com/guidesiderio) |
