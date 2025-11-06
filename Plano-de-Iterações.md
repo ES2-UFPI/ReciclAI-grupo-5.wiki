@@ -112,8 +112,7 @@ A próxima sprint buscará consolidar as implementações e iniciar os testes in
 | **Coletor** | Visualizar e aceitar coletas pendentes | [#41](https://github.com/guidesiderio/reciclai/issues/41) | 8 | [ ] |
 | **Recicladora** | Registrar recebimento de resíduos | [#42](https://github.com/guidesiderio/reciclai/issues/42) | 8 | [ ] |
 | **Sistema** | Criar dashboards e redirecionamentos por tipo de usuário | [#44](https://github.com/guidesiderio/reciclai/issues/44) [#45](https://github.com/guidesiderio/reciclai/issues/45) [#46](https://github.com/guidesiderio/reciclai/issues/46) [#47](https://github.com/guidesiderio/reciclai/issues/47) [#48](https://github.com/guidesiderio/reciclai/issues/48) [#49](https://github.com/guidesiderio/reciclai/issues/49) | 6 | [ ] |
-| **Gerador** | Sistema de gamificação | [#50](https://github.com/guidesiderio/reciclai/issues/50) [#51](https://github.com/guidesiderio/reciclai/issues/51) [#52](https://github.com/guidesiderio/reciclai/issues/52) 
-[#53](https://github.com/orgs/ES2-UFPI/projects/97/views/1?pane=issue&itemId=137660360&issue=ES2-UFPI%7CReciclAI-grupo-5%7C53)| 7 | [ ] |
+| **Gerador** | Sistema de gamificação | [#50](https://github.com/guidesiderio/reciclai/issues/50)[#51](https://github.com/guidesiderio/reciclai/issues/51) [#52](https://github.com/guidesiderio/reciclai/issues/52)[#53](https://github.com/orgs/ES2-UFPI/projects/97/views/1?pane=issue&itemId=137660360&issue=ES2-UFPI%7CReciclAI-grupo-5%7C53)| 7 | [ ] |
 
 ---
 
