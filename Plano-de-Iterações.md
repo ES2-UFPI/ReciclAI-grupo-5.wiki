@@ -116,5 +116,110 @@ A próxima sprint buscará consolidar as implementações e iniciar os testes in
 
 ---
 
+# Sprint Review — 2ª Iteração
+
+## O que foi planejado
+
+A 2ª Iteração teve como foco implementar os principais fluxos funcionais do ReciclAI, envolvendo Gerador, Coletor e Recicladora, além de consolidar a estrutura interna e iniciar o sistema de gamificação. As histórias planejadas foram:
+
+- **Gerador**
+  - Registrar resíduos (issues #53, #54, #55)
+  - Visualizar status das solicitações de coleta (#40)
+
+- **Coletor**
+  - Visualizar e aceitar coletas pendentes (#41)
+
+- **Recicladora**
+  - Registrar recebimento de resíduos (#42)
+
+- **Sistema**
+  - Criar dashboards e redirecionamentos por tipo de usuário (issues #44, #45, #46, #47, #48, #49)
+
+- **Gerador – Gamificação**
+  - Implementar regras de pontuação e tela de recompensas (issues #50, #51, #52, #53)
+
+Total planejado: **45 pontos**.
+
+
+## O que foi implementado
+
+Todas as histórias planejadas foram concluídas. A sprint entregou um incremento completo, abrangendo tanto o fluxo principal quanto melhorias internas importantes.
+
+### Entregas principais concluídas
+
+- **Registrar resíduos**
+  - Lógica de criação (#53)
+  - Telas de cadastro (#54)
+  - Integração entre telas e backend (#55)
+
+- **Gerador**
+  - Visualização do status de coletas (#40)
+  - Dashboard do gerador (#44, #52)
+
+- **Coletor**
+  - Visualizar e aceitar coletas pendentes (#41, #69)
+  - Fluxo completo de gerenciamento de coletas (#67)
+
+- **Recicladora**
+  - Registrar recebimento de resíduos (#42, #58)
+  - Finalização e pontuação da recicladora (#50)
+
+- **Sistema**
+  - Dashboards completos por tipo de usuário (#44 a #49)
+  - Redirecionamentos de login e cadastro (#39)
+  - Landing page (#59)
+  - Melhorias de telas e UX (#80, #81)
+
+- **Gamificação**
+  - Sistema de pontos (#51)
+  - Tela de recompensas (#75)
+  - Backend completo da gamificação (#82)
+
+
+### Entregas estruturais internas
+
+- Modelagem e banco de dados (#60, #86)
+- Signals (#46, #84)
+- Correções de consistência entre Resíduo e Coleta (#83)
+- Revisão geral do fluxo principal (#79)
+- Base de testes automatizados (#38)
+
+### Correções de bugs
+
+- Ajustes no fluxo do Coletor (#78)
+- Correções de consistência (#83)
+
+
+---
+
+# Sprint Retrospective — 2ª Iteração
+
+## Problemas Identificados
+
+- Complexidade maior do que o esperado nos fluxos principais.
+- Sobrecarga de tarefas estruturais (models, signals, refatorações).
+- Ajustes recorrentes de UX ao longo da sprint.
+- Dependências entre tarefas dificultando paralelização.
+- Rotas, nomes e componentes inconsistentes em alguns momentos.
+- Comunicação entre membros poderia ter sido mais frequente.
+
+
+## Ações de Melhoria
+
+- Realizar reuniões rápidas de alinhamento para reduzir retrabalho.
+- Dividir histórias grandes em subtarefas menores e mais objetivas.
+- Estabelecer padrões claros de nomenclatura de rotas, models, views e signals.
+- Padronizar protótipos de UI/UX antes de implementar telas grandes.
+- Ampliar cobertura da base de testes, incluindo cenários críticos.
+- Documentar modificações internas relevantes para sincronização da equipe.
+
+
+---
+
+# Observações Finais — 2ª Iteração
+
+A 2ª Iteração representou um avanço significativo no desenvolvimento do ReciclAI. A equipe conseguiu entregar todas as histórias planejadas, consolidando os fluxos principais do sistema e estruturando de forma robusta as funcionalidades dos perfis de Gerador, Coletor e Recicladora. Além das entregas previstas, foram implementadas refatorações importantes que corrigiram inconsistências internas e fortaleceram a arquitetura do projeto.
+
+Apesar dos desafios encontrados, a equipe mostrou evolução em colaboração, autonomia e entendimento da base tecnológica. A experiência adquirida nesta sprint estabelece uma base sólida para as próximas iterações, que poderão focar no refinamento da experiência do usuário, melhoria de testes e expansão das funcionalidades.
 
 
