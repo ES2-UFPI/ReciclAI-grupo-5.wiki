@@ -43,7 +43,7 @@
 | **Anthony** | Desenvolveu todas as *issues* do back-end e criou os *mockups* do front-end | 3.0 |
 | **Guilherme** | Estudou o framework **Django** | 0.4 |
 | **Douglas** | Responsável pela criação das telas | 0.3 |
-| **Alan** | Estudou o framework **Django** | 0.3 |
+| **Alan** | Fez o redirecionamento das URLs | 0.3 |
 
 ---
 
