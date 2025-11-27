@@ -84,12 +84,12 @@ A próxima sprint buscará consolidar as implementações e iniciar os testes in
 # 2ª Iteração
 
 ## Informações Gerais da Sprint
-| **Descrição** | **Valores** |
-|----------------|-------------|
-| **Data de início** | 06/11/2025 |
-| **Data de término** | 25/11/2025 |
-| **Duração** | 20 dias |
-| **Pontos totais** | 45 |
+| **Descrição**       | **Valores**                                                     |
+| ------------------- | --------------------------------------------------------------- |
+| **Data de início**  | 06/11/2025                                                      |
+| **Data de término** | 25/11/2025                                                      |
+| **Duração**         | 20 dias                                                         |
+| **Pontos totais**   | 45                                                              |
 | **Líder da sprint** | [Guilherme Oliveira Desidério](https://github.com/guidesiderio) |
 
 ---
@@ -105,94 +105,75 @@ A próxima sprint buscará consolidar as implementações e iniciar os testes in
 ---
 
 ## Histórias Planejadas da Sprint
-| **Caso de Uso** | **Tarefa** | **Issues** | **Pontos** | **Finalizada** |
-|------------------|-------------|-------------|--------------|----------------|
-| **Gerador** | Registrar resíduos | [#53](https://github.com/guidesiderio/reciclai/issues/53) [#54](https://github.com/guidesiderio/reciclai/issues/54) [#55](https://github.com/guidesiderio/reciclai/issues/55)| 8 | [ ] |
-| **Gerador** | Visualizar status das solicitações de coleta | [#40](https://github.com/guidesiderio/reciclai/issues/40) | 8 | [ ] |
-| **Coletor** | Visualizar e aceitar coletas pendentes | [#41](https://github.com/guidesiderio/reciclai/issues/41) | 8 | [ ] |
-| **Recicladora** | Registrar recebimento de resíduos | [#42](https://github.com/guidesiderio/reciclai/issues/42) | 8 | [ ] |
-| **Sistema** | Criar dashboards e redirecionamentos por tipo de usuário | [#44](https://github.com/guidesiderio/reciclai/issues/44) [#45](https://github.com/guidesiderio/reciclai/issues/45) [#46](https://github.com/guidesiderio/reciclai/issues/46) [#47](https://github.com/guidesiderio/reciclai/issues/47) [#48](https://github.com/guidesiderio/reciclai/issues/48) [#49](https://github.com/guidesiderio/reciclai/issues/49) | 6 | [ ] |
-| **Gerador** | Sistema de gamificação | [#50](https://github.com/guidesiderio/reciclai/issues/50)[#51](https://github.com/guidesiderio/reciclai/issues/51) [#52](https://github.com/guidesiderio/reciclai/issues/52) [#53](https://github.com/orgs/ES2-UFPI/projects/97/views/1?pane=issue&itemId=137660360&issue=ES2-UFPI%7CReciclAI-grupo-5%7C53)| 7 | [ ] |
-
----
-
-# Sprint Review — 2ª Iteração
-
-## O que foi planejado
-
-A 2ª Iteração teve como foco implementar os principais fluxos funcionais do ReciclAI, envolvendo Gerador, Coletor e Recicladora, além de consolidar a estrutura interna e iniciar o sistema de gamificação. As histórias planejadas foram:
-
-- **Gerador**
-  - Registrar resíduos (issues #53, #54, #55)
-  - Visualizar status das solicitações de coleta (#40)
-
-- **Coletor**
-  - Visualizar e aceitar coletas pendentes (#41)
-
-- **Recicladora**
-  - Registrar recebimento de resíduos (#42)
-
-- **Sistema**
-  - Criar dashboards e redirecionamentos por tipo de usuário (issues #44, #45, #46, #47, #48, #49)
-
-- **Gerador – Gamificação**
-  - Implementar regras de pontuação e tela de recompensas (issues #50, #51, #52, #53)
+| **Caso de Uso** | **Tarefa**                                               | **Issues**                                                                                                                                                                                                                                                                                                                                                                          | **Pontos** |
+| --------------- | -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| **Gerador**     | Registrar resíduos                                       | [#53](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/53) [#54](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/54) [#55](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/55)                                                                                                                                                                                           | 8          |
+| **Gerador**     | Visualizar status das solicitações de coleta             | [#40](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/40)                                                                                                                                                                                                                                                                                                                       | 8          |
+| **Coletor**     | Visualizar e aceitar coletas pendentes                   | [#41](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/41)                                                                                                                                                                                                                                                                                                                       | 8          |
+| **Recicladora** | Registrar recebimento de resíduos                        | [#42](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/42)                                                                                                                                                                                                                                                                                                                       | 8          |
+| **Sistema**     | Criar dashboards e redirecionamentos por tipo de usuário | [#44](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/44) [#45](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/45) [#46](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/46) [#47](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/47) [#48](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/48) [#49](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/49) | 6          |
+| **Gerador**     | Sistema de gamificação                                   | [#50](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/50) [#51](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/51) [#52](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/52) [#53](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/53)                                                                                                                             | 7          |
 
 Total planejado: **45 pontos**.
 
+---
+
+## Histórias Implementadas da Sprint
+
+| **Caso de Uso** | **Tarefa**                                         | **Issues**                                                                                                                                                                                                                                                                                                            | **Pontos** | **Finalizada** |
+| --------------- | -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | -------------- |
+| Gerador         | Registrar resíduos (lógica, telas e integração)    | [#38](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/38) [#53](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/53) [#54](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/54) [#55](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/55)                                                               | 8          | [x]            |
+| Gerador         | Visualizar status das solicitações de coleta       | [#40](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/40)                                                                                                                                                                                                                                                         | 8          | [x]            |
+| Gerador         | Dashboard do gerador                               | [#44](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/44) [#52](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/52)                                                                                                                                                                                           | 8          | [x]            |
+| Coletor         | Visualizar e aceitar coletas pendentes             | [#41](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/41) [#69](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/69)                                                                                                                                                                                           | 8          | [x]            |
+| Coletor         | Fluxo completo de gerenciamento de coletas         | [#67](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/67)                                                                                                                                                                                                                                                         | 8          | [x]            |
+| Recicladora     | Registrar recebimento de resíduos                  | [#42](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/42) [#58](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/58)                                                                                                                                                                                           | 8          | [x]            |
+| Recicladora     | Finalização e pontuação                            | [#50](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/50)                                                                                                                                                                                                                                                         | 8          | [x]            |
+| Sistema         | Dashboards e redirecionamentos por tipo de usuário | [#45](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/45) [#46](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/46) [#47](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/47) [#48](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/48) [#49](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/49) | 6          | [x]            |
+| Sistema         | Redirecionamentos de login e cadastro              | [#39](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/39)                                                                                                                                                                                                                                                         | 6          | [x]            |
+| Sistema         | Landing page                                       | [#59](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/59) [#57](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/57)                                                                                                                                                                                           | 6          | [x]            |
+| Sistema         | Melhorias de telas e UX                            | [#80](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/80) [#81](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/81)                                                                                                                                                                                           | 6          | [x]            |
+| Gamificação     | Sistema de pontos                                  | [#51](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/51) [#4](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/4)                                                                                                                                                                                             | 7          | [x]            |
+| Gamificação     | Tela de recompensas                                | [#75](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/75)                                                                                                                                                                                                                                                         | 7          | [x]            |
+| Estrutural      | Modelagem e banco de dados                         | [#60](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/60) [#86](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/86)                                                                                                                                                                                           | 5          | [x]            |
+| Estrutural      | Signals/Models                                     | [#84](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/84) [#85](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/85)                                                                                                                                                                                           | 5          | [x]            |
+| Estrutural      | Revisão geral do fluxo principal                   | [#79](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/79)                                                                                                                                                                                                                                                         | 5          | [x]            |
+| Correções       | Testes                                             | [#82](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/82) [#43](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/43)                                                                                                                                                                                           | 5          | [x]            |
+| Correções       | Ajustes no fluxo do Coletor                        | [#78](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/78)                                                                                                                                                                                                                                                         | 3          | [x]            |
+| Correções       | Correções de consistência                          | [#83](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/83)                                                                                                                                                                                                                                                         | 3          | [x]            |
+
+Total necessário: **120 pontos**.
+
+---
+
+# Sprint Review
+
+## O que foi planejado
+
+A 2ª Iteração teve como foco implementar os principais fluxos funcionais do ReciclAI, envolvendo Gerador, Coletor e Recicladora, além de consolidar a estrutura interna e iniciar o sistema de gamificação.
+
+- Registro de resíduos
+- Visualização do status das solicitações de coleta
+- Aceitação e gerenciamento de coletas
+- Registro de recebimento de resíduos
+- Implementação de dashboards e redirecionamentos por tipo de usuário
+- Desenvolvimento inicial do sistema de gamificação
 
 ## O que foi implementado
 
 Todas as histórias planejadas foram concluídas. A sprint entregou um incremento completo, abrangendo tanto o fluxo principal quanto melhorias internas importantes.
 
-### Entregas principais concluídas
-
-- **Registrar resíduos**
-  - Lógica de criação (#53)
-  - Telas de cadastro (#54)
-  - Integração entre telas e backend (#55)
-
-- **Gerador**
-  - Visualização do status de coletas (#40)
-  - Dashboard do gerador (#44, #52)
-
-- **Coletor**
-  - Visualizar e aceitar coletas pendentes (#41, #69)
-  - Fluxo completo de gerenciamento de coletas (#67)
-
-- **Recicladora**
-  - Registrar recebimento de resíduos (#42, #58)
-  - Finalização e pontuação da recicladora (#50)
-
-- **Sistema**
-  - Dashboards completos por tipo de usuário (#44 a #49)
-  - Redirecionamentos de login e cadastro (#39)
-  - Landing page (#59)
-  - Melhorias de telas e UX (#80, #81)
-
-- **Gamificação**
-  - Sistema de pontos (#51)
-  - Tela de recompensas (#75)
-  - Backend completo da gamificação (#82)
-
-
-### Entregas estruturais internas
-
-- Modelagem e banco de dados (#60, #86)
-- Signals (#46, #84)
-- Correções de consistência entre Resíduo e Coleta (#83)
-- Revisão geral do fluxo principal (#79)
-- Base de testes automatizados (#38)
-
-### Correções de bugs
-
-- Ajustes no fluxo do Coletor (#78)
-- Correções de consistência (#83)
-
+- Implementação completa dos fluxos funcionais do sistema
+- Dashboards e navegação revisados e unificados
+- Sistema de pontos, recompensas e gamificação
+- Melhorias na experiência do usuário e nas interfaces
+- Ajustes estruturais, consistência interna e refatorações
+- Base inicial de testes automatizados
+- Correções de bugs e aperfeiçoamento do fluxo principal
 
 ---
 
-# Sprint Retrospective — 2ª Iteração
+# Sprint Retrospective
 
 ## Problemas Identificados
 
@@ -203,7 +184,6 @@ Todas as histórias planejadas foram concluídas. A sprint entregou um increment
 - Rotas, nomes e componentes inconsistentes em alguns momentos.
 - Comunicação entre membros poderia ter sido mais frequente.
 
-
 ## Ações de Melhoria
 
 - Realizar reuniões rápidas de alinhamento para reduzir retrabalho.
@@ -213,13 +193,29 @@ Todas as histórias planejadas foram concluídas. A sprint entregou um increment
 - Ampliar cobertura da base de testes, incluindo cenários críticos.
 - Documentar modificações internas relevantes para sincronização da equipe.
 
+---
+
+## Testes Implementados
+
+| Membro                                                          | Issues                                                                                                                      |
+| --------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| [Guilherme Oliveira Desidério](https://github.com/guidesiderio) | [#43](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/43) [#82](https://github.com/ES2-UFPI/ReciclAI-grupo-5/issues/82) |
+
+---
+
+## Avaliação de Desempenho
+
+| **Aluno**     | **O que realizou**                                                       | **Nota** |
+|---------------|---------------------------------------------------------------------------|----------|
+| **Guilherme** | Concluiu todas as suas tarefas relacionadas ao backend e frontend         | 1.7      |
+| **Anthony**   | Concluiu todas as suas tarefas relacionadas ao backend, CI/CD e deploy    | 1.7      |
+| **Douglas**   | Responsável pela criação das telas                                        | 0.3      |
+| **Alan**      | Estudou o framework Django                                                | 0.3      |
 
 ---
 
 # Observações Finais — 2ª Iteração
 
-A 2ª Iteração representou um avanço significativo no desenvolvimento do ReciclAI. A equipe conseguiu entregar todas as histórias planejadas, consolidando os fluxos principais do sistema e estruturando de forma robusta as funcionalidades dos perfis de Gerador, Coletor e Recicladora. Além das entregas previstas, foram implementadas refatorações importantes que corrigiram inconsistências internas e fortaleceram a arquitetura do projeto.
+A 2ª Iteração representou um avanço significativo no desenvolvimento do ReciclAI. A equipe conseguiu entregar todas as histórias planejadas, consolidando os fluxos principais do sistema e estruturando as funcionalidades dos perfis de Gerador, Coletor e Recicladora. Além das entregas previstas, foram implementadas refatorações importantes que corrigiram inconsistências internas.
 
-Apesar dos desafios encontrados, a equipe mostrou evolução em colaboração, autonomia e entendimento da base tecnológica. A experiência adquirida nesta sprint estabelece uma base sólida para as próximas iterações, que poderão focar no refinamento da experiência do usuário, melhoria de testes e expansão das funcionalidades.
-
-
+Apesar dos desafios encontrados, a equipe mostrou evolução em colaboração, autonomia e entendimento da base tecnológica. A experiência adquirida nesta sprint estabelece uma base para as próximas iterações, que poderão focar no refinamento da experiência do usuário, melhoria de testes e expansão das funcionalidades.
