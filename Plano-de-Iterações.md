@@ -210,7 +210,7 @@ Todas as histórias planejadas foram concluídas. A sprint entregou um increment
 | **Guilherme** | Concluiu todas as suas tarefas relacionadas ao backend e frontend         | 1.7      |
 | **Anthony**   | Concluiu todas as suas tarefas relacionadas ao backend, CI/CD e deploy    | 1.7      |
 | **Douglas**   | Responsável pela criação das telas                                        | 0.3      |
-| **Alan**      | Estudou o framework Django                                                | 0.3      |
+| **Alan**      | Fez o redirecionamento das URLs                                           | 0.3      |
 
 ---
 
